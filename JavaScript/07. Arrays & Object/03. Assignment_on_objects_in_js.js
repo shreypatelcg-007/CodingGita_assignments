@@ -184,7 +184,7 @@ let employee1 = {
     name: "Amit",
     age: 25,
     salary: 30000
-};
+}; 
 
 function Employee(name, age, salary) {
     this.name = name;
